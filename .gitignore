@@ -1,0 +1,11 @@
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.kiro/
+.DS_Store
+__MACOSX/
+Thumbs.db
